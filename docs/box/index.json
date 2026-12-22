@@ -17,6 +17,10 @@
       "name": "摸鱼"
     },
     {
+      "url": "https://zhangqun1818.serv00.net/zq/api.json",
+      "name": "老张"
+    },
+    {
       "url": "https://ztha.top/TVBox/thdjk.json",
       "name": "挺好"
     },
@@ -91,10 +95,6 @@
     {
       "url": "https://szyyds.cn/tv/x.json",
       "name": "小马"
-    },
-    {
-      "url": "https://6296.kstore.vip/facat.json",
-      "name": "肥猫"
     },
     {
       "url": "http://xhztv.top/4k.json",
