@@ -17,10 +17,6 @@
       "name": "摸鱼"
     },
     {
-      "url": "https://zhangqun1818.serv00.net/zq/api.json",
-      "name": "老张"
-    },
-    {
       "url": "https://ztha.top/TVBox/thdjk.json",
       "name": "挺好"
     },
@@ -63,10 +59,6 @@
     {
       "url": "https://raw.githubusercontent.com/gaotianliuyun/gao/master/js.json",
       "name": "高天流云"
-    },
-    {
-      "url": "https://raw.githubusercontent.com/dxawi/0/main/0.json",
-      "name": "ray"
     },
     {
       "url": "http://150.158.52.248/tgyg/bbm.json",
