@@ -17,10 +17,6 @@
       "name": "摸鱼"
     },
     {
-      "url": "https://zhangqun1818.serv00.net/zq/api.json",
-      "name": "老张"
-    },
-    {
       "url": "https://ztha.top/TVBox/thdjk.json",
       "name": "挺好"
     },
@@ -31,6 +27,10 @@
     {
       "url": "https://gh-proxy.com/raw.githubusercontent.com/yw88075/tvbox/main/yw.json",
       "name": "心魔"
+    },
+    {
+      "url": "http://home.jundie.top:81/top98.json",
+      "name": "俊宇"
     },
     {
       "url": "https://clun.top/box.json",
@@ -51,6 +51,10 @@
     {
       "url": "https://www.cttv.vip/ys/json/ctys.json",
       "name": "刺桐"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/guot55/yg/main/pg/bh.json",
+      "name": "宝盒"
     },
     {
       "url": "http://47.96.82.41:5188/svip/svip.json",
